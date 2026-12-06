@@ -115,6 +115,14 @@ nav a.cta:hover{background:var(--blue-d);color:#fff}
 .game .d span{font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
 .game h3{font-family:var(--h);font-weight:700;text-transform:uppercase;font-size:1.3rem;line-height:1.1}
 .game small{display:block;font-size:.8rem;opacity:.85;margin-top:4px}
+/* o que fazemos / pilares / apoio */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.why article{background:var(--mist);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.alt .why article{background:#fff}
+.why .n{font-family:var(--h);font-weight:700;color:var(--blue);font-size:2.4rem;line-height:1;display:block}
+.why .k{display:inline-block;background:var(--gold-s);color:var(--ink);font-weight:800;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.why h3{font-family:var(--h);font-weight:700;text-transform:uppercase;font-size:1.4rem;margin:10px 0 6px;line-height:1.1}
+.why p{font-size:.95rem;line-height:1.65}
 /* história */
 .story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .frame{position:relative;max-width:480px}
@@ -198,15 +206,16 @@ nav a.cta:hover{background:var(--blue-d);color:#fff}
 .news em{font-style:normal;color:var(--blue);font-weight:800;font-size:.75rem;text-transform:uppercase}
 .news h3{font-family:var(--h);font-weight:700;text-transform:uppercase;font-size:1.25rem;line-height:1.1;margin:6px 0}
 .empty{border:2px dashed var(--blue);border-radius:var(--r);padding:30px;text-align:center;font-weight:600;grid-column:1/-1;color:var(--blue-d);background:var(--mist)}
-/* galeria (mosaico: cada foto no seu formato) */
-.gal{columns:4 220px;column-gap:12px;margin-top:28px}
-.gal button{display:block;width:100%;margin:0 0 12px;break-inside:avoid;border:0;padding:0;cursor:zoom-in;overflow:hidden;background:#dfe9ff;position:relative;border-radius:14px}
-.gal button.h{aspect-ratio:3/2}
-.gal button.v{aspect-ratio:2/3}
+/* galeria (mosaico: cada foto no seu formato, com filtros e "ver mais") */
+.gtabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.gal{columns:4 220px;column-gap:12px;margin-top:24px}
+.gal button{display:block;width:100%;margin:0 0 12px;break-inside:avoid;border:0;padding:0;cursor:zoom-in;overflow:hidden;background:#dfe9ff;position:relative;border-radius:14px;aspect-ratio:3/2}
 .gal button::after{content:"+";position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:800;font-size:1.3rem;line-height:34px;text-align:center;opacity:0;transform:scale(.6);transition:.25s}
 .gal button:hover::after,.gal button:focus-visible::after{opacity:1;transform:none}
-.gal img,.gal .ph{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .gal button:hover img{transform:scale(1.05)}
+.gmore{margin-top:20px;text-align:center}
+.gnote{font-size:.85rem;opacity:.75;margin-top:6px}
 dialog{border:0;background:rgba(14,27,77,.95);width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;color:#fff}
 dialog[open]{display:flex;align-items:center;justify-content:center}
 dialog img{max-height:82vh;max-height:82dvh;max-width:92vw;object-fit:contain;border-radius:10px}
@@ -221,11 +230,6 @@ dialog button{position:absolute;background:var(--gold);border:0;border-radius:50
 .social h2{font-family:var(--h);font-weight:700;text-transform:uppercase;font-size:clamp(1.8rem,4.5vw,3rem);line-height:1.05}
 .social p{max-width:52ch;margin-top:6px}
 /* apoio */
-.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-.why article{background:var(--mist);border:1px solid var(--line);border-radius:var(--r);padding:26px}
-.why .n{font-family:var(--h);font-weight:700;color:var(--blue);font-size:2.4rem;line-height:1;display:block}
-.why h3{font-family:var(--h);font-weight:700;text-transform:uppercase;font-size:1.4rem;margin:8px 0 6px;line-height:1.1}
-.why p{font-size:.95rem;line-height:1.65}
 .ap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
 .ap article{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;padding:22px;min-height:160px;transition:transform .3s,box-shadow .3s}
 .ap article:hover{transform:translateY(-5px);box-shadow:var(--sh)}
@@ -239,6 +243,7 @@ dialog button{position:absolute;background:var(--gold);border:0;border-radius:50
 .logos .pcard{display:flex;gap:22px;align-items:center;background:linear-gradient(135deg,var(--blue),var(--blue-d));color:#fff;max-width:640px;padding:20px;justify-content:flex-start;box-shadow:var(--sh);transition:transform .3s}
 .logos .pcard:hover{transform:translateY(-3px)}
 .pcard img{width:150px;height:110px;flex:none;object-fit:contain}
+.pcard .lg{width:150px;min-height:110px;flex:none;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--h);font-weight:700;text-transform:uppercase;font-size:1.3rem;line-height:1.1;background:rgba(255,255,255,.14);border-radius:14px;padding:10px}
 .pcard p{font-size:.9rem;line-height:1.6}
 .logos .slot{width:min(100%,340px);min-height:104px;border:2px dashed var(--blue);color:var(--blue);flex-direction:column;text-align:center;gap:2px;background:var(--mist);transition:.2s}
 .slot b{font-family:var(--h);font-weight:700;text-transform:uppercase;font-size:1.25rem;line-height:1.1}
@@ -252,13 +257,14 @@ dialog button{position:absolute;background:var(--gold);border:0;border-radius:50
 .final .lead{margin:0 auto 30px}
 /* footer */
 footer{background:var(--ink);color:#fff;padding:52px 0 26px;font-size:.9rem}
-.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1.3fr;gap:34px}
 footer h4{font-family:var(--h);font-weight:700;color:var(--gold);text-transform:uppercase;margin-bottom:10px;letter-spacing:.05em;font-size:1.1rem}
 footer ul{list-style:none}
 footer li{margin:2px 0}
-footer li a{display:inline-block;padding:7px 0}
+footer li a,footer li .it{display:inline-flex;align-items:center;gap:10px;padding:7px 0;overflow-wrap:anywhere}
 footer a{text-decoration:none}
 footer a:hover{color:var(--gold)}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .copy{border-top:1px solid rgba(255,255,255,.18);margin-top:30px;padding-top:18px;font-size:.78rem;opacity:.85}
 /* reveal */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
@@ -302,7 +308,7 @@ nav a.cta{margin:20px 0 0;text-align:center;border-radius:999px;padding:16px}
 .steps{flex-wrap:wrap}
 .ap{grid-template-columns:1fr}
 .ap article{min-height:0}
-.social .btn,.hero .btn,.final .btn,.story .btn,.medal.ouro .btn{width:100%}
+.social .btn,.hero .btn,.final .btn,.story .btn,.medal.ouro .btn,.gmore .btn{width:100%}
 .logos .slot{width:100%}
 .brand{font-size:1.1rem}
 .brand img{width:38px;height:38px}
@@ -343,6 +349,14 @@ nav a.cta{margin:20px 0 0;text-align:center;border-radius:999px;padding:16px}
 
 <section class="nums" aria-label="Números do projeto"><div class="wrap g" id="nums"></div></section>
 
+<section class="sec alt" id="agenda" hidden>
+<div class="wrap">
+<p class="tag">Agenda</p>
+<h2 class="ttl">Próximos jogos</h2>
+<div class="games" id="games"></div>
+</div>
+</section>
+
 <section class="sec about" id="projeto">
 <div class="wrap grid">
 <div class="rv">
@@ -355,15 +369,21 @@ nav a.cta{margin:20px 0 0;text-align:center;border-radius:999px;padding:16px}
 </div>
 </section>
 
-<section class="sec alt" id="agenda" hidden>
+<section class="sec alt" id="frentes">
 <div class="wrap">
-<p class="tag">Agenda</p>
-<h2 class="ttl">Próximos jogos</h2>
-<div class="games" id="games"></div>
+<p class="tag">O que fazemos</p>
+<h2 class="ttl">Transformando vidas pelo esporte</h2>
+<p class="lead">Do Sub-10 ao adulto, no masculino e no feminino, o Futsal Social vai além do treino: forma atletas, fortalece valores e aproxima quem quer ajudar.</p>
+<div class="why">
+<article class="rv"><span class="k">Do Sub-10 ao adulto</span><h3>Formação esportiva</h3><p>Treinos durante a semana para meninos e meninas, preparando atletas para competições e amistosos de alto rendimento.</p></article>
+<article class="rv"><span class="k">Dentro e fora da quadra</span><h3>Formação humana</h3><p>Respeito, integridade e perseverança em cada treino. Aqui, todos somos iguais e caminhamos lado a lado.</p></article>
+<article class="rv"><span class="k">Rede de apoio</span><h3>Comunidade que ajuda</h3><p>Atletas de outras cidades já treinam com a gente, e parceiros como o Instituto Cruz Azul e o Pé de Anjo mostram que o esporte une quem quer fazer o bem.</p></article>
+</div>
+<div class="row cta-row"><a class="btn line" href="#parceiros">Conheça quem caminha com a gente</a></div>
 </div>
 </section>
 
-<section class="sec alt story" id="historia">
+<section class="sec story" id="historia">
 <div class="wrap grid">
 <div class="frame rv">
 <!-- IMAGEM: lazaro.jpg (retrato vertical 4:5, 1080x1350) -->
@@ -380,9 +400,9 @@ nav a.cta{margin:20px 0 0;text-align:center;border-radius:999px;padding:16px}
 </div>
 </section>
 
-<section class="sec" id="trajetoria"><div class="wrap"><p class="tag">Trajetória</p><h2 class="ttl">Cada ano, um novo capítulo</h2><div class="tl" id="tl" tabindex="0" role="region" aria-label="Linha do tempo"></div></div></section>
+<section class="sec alt" id="trajetoria"><div class="wrap"><p class="tag">Trajetória</p><h2 class="ttl">Cada ano, um novo capítulo</h2><div class="tl" id="tl" tabindex="0" role="region" aria-label="Linha do tempo"></div></div></section>
 
-<section class="sec alt" id="equipes">
+<section class="sec" id="equipes">
 <div class="wrap">
 <p class="tag">Equipes</p>
 <h2 class="ttl">Do Sub-10 ao adulto</h2>
@@ -415,14 +435,17 @@ nav a.cta{margin:20px 0 0;text-align:center;border-radius:999px;padding:16px}
 <div class="wrap">
 <p class="tag">Galeria</p>
 <h2 class="ttl">Momentos que ficam</h2>
+<p class="gnote">Toque numa foto para ver em tela cheia.</p>
+<div class="gtabs tabs" id="gtabs" role="group" aria-label="Filtrar fotos"></div>
 <div class="gal" id="gal"></div>
+<div class="gmore" id="gmore" hidden><button class="btn line" id="gmorebtn" type="button">Ver mais fotos</button></div>
 </div>
 </section>
 
 <section class="social" id="redes">
 <div class="wrap">
 <div><h2>Acompanhe a rotina do time</h2><p>Treinos, jogos e bastidores do Futsal Social todos os dias no Instagram.</p></div>
-<div class="row"><a class="btn" href="https://www.instagram.com/futsalsocialbr" target="_blank" rel="noopener noreferrer">Seguir @futsalsocialbr</a></div>
+<div class="row"><a class="btn" href="https://www.instagram.com/futsalsocialbr" target="_blank" rel="noopener noreferrer">Seguir @futsalsocialbr</a><a class="btn ghost" href="mailto:futsalsocialbr@gmail.com">Falar por e-mail</a></div>
 </div>
 </section>
 
@@ -451,7 +474,7 @@ nav a.cta{margin:20px 0 0;text-align:center;border-radius:999px;padding:16px}
 <p class="tag">Vem com a gente</p>
 <h2 class="ttl">Sua marca pode fazer parte dessa história.</h2>
 <p class="lead">Toda trajetória que cresce começa com alguém que acreditou primeiro. Apoie o Futsal Social e ajude a transformar esporte em oportunidade, e oportunidade em futuro.</p>
-<a class="btn" id="ptn" href="https://www.instagram.com/futsalsocialbr" target="_blank" rel="noopener noreferrer">Seja um parceiro</a>
+<a class="btn" id="ptn" href="mailto:futsalsocialbr@gmail.com">Seja um parceiro</a>
 </div>
 </section>
 </main>
@@ -459,12 +482,14 @@ nav a.cta{margin:20px 0 0;text-align:center;border-radius:999px;padding:16px}
 <footer id="contato">
 <div class="wrap">
 <div class="fg">
-<div><img src="escudo.png" alt="Escudo do Futsal Social" width="70" height="70" style="margin-bottom:12px"><p><b>FUTSAL SOCIAL</b> — Mais que futsal. Uma missão para a vida.</p><p>Fronteira dos Vales, MG · Desde 2021</p></div>
+<div><img src="escudo.png" alt="Escudo do Futsal Social" width="70" height="70" style="margin-bottom:12px"><p><b>FUTSAL SOCIAL</b> — Mais que futsal. Uma missão para a vida.</p><p>Desenvolvimento esportivo e humano pelo futsal. Desde 2021.</p></div>
 <div><h4>Navegue</h4><ul><li><a href="#projeto">O Projeto</a></li><li><a href="#equipes">Equipes</a></li><li><a href="#conquistas">Competições</a></li><li><a href="#noticias">Notícias</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#parceiros">Parceiros</a></li></ul></div>
 <div><h4>Contato</h4><ul>
-<li><a href="https://www.instagram.com/futsalsocialbr" target="_blank" rel="noopener noreferrer">Instagram @futsalsocialbr</a></li>
-<li><a href="https://www.instagram.com/laz_santos/" target="_blank" rel="noopener noreferrer">Lázaro Santos @laz_santos</a></li>
-<li><a href="https://www.instagram.com/graziclicks/" target="_blank" rel="noopener noreferrer">Graziela Souza @graziclicks</a></li></ul></div>
+<li><a href="mailto:futsalsocialbr@gmail.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>futsalsocialbr@gmail.com</a></li>
+<li><a href="https://www.instagram.com/futsalsocialbr" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/></svg>@futsalsocialbr</a></li>
+<li><a href="https://www.instagram.com/laz_santos/" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/></svg>Lázaro Santos @laz_santos</a></li>
+<li><a href="https://www.instagram.com/graziclicks/" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/></svg>Graziela Souza @graziclicks</a></li>
+<li><span class="it"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Fronteira dos Vales, MG</span></li></ul></div>
 </div>
 <p class="copy">© <span id="yr">2026</span> Futsal Social. Todos os direitos reservados. Imagens de atletas menores de idade utilizadas com autorização dos responsáveis.</p>
 </div>
@@ -479,10 +504,11 @@ try{
 var CFG={
  inicioProjeto:2021,
  modoEdicao:false, /* true = mostra "Anexar: arquivo.jpg" nos espaços sem foto; false = visual limpo para produção */
- contatoParceria:"https://www.instagram.com/futsalsocialbr", /* troque por link do WhatsApp (https://wa.me/55DDDNUMERO) quando houver */
+ email:"futsalsocialbr@gmail.com",
+ contatoParceria:"mailto:futsalsocialbr@gmail.com?subject=Quero%20ser%20parceiro%20do%20Futsal%20Social", /* pode trocar por link do WhatsApp (https://wa.me/55DDDNUMERO) */
  numeros:{atletas:"+100",categorias:"+10"}, /* anos de trajetória e pódios no JEMG são calculados automaticamente */
 
- /* VÍDEO DO HERO (opcional): se os arquivos existirem na raiz, tocam sem som sobre a foto. Se não existirem, a foto é mantida. */
+ /* VÍDEO DO HERO (opcional): se os arquivos existirem na raiz, tocam sem som sobre a foto. */
  heroVideo:{horizontal:"hero-video.mp4",vertical:"hero-video-vertical.mp4"},
 
  /* PRÓXIMOS JOGOS: a seção só aparece se houver jogos aqui. data no formato AAAA-MM-DD. */
@@ -508,11 +534,13 @@ var CFG={
   {m:"ouro",n:"JEMG",a:2026,c:"Feminino · Módulo I"},
   {m:"ouro",n:"Torneio de Verão Machacalis",a:2026,c:"Masculino · Adulto"},
   {m:"ouro",n:"Liga dos Campeões",a:2025,c:"Masculino · Sub-16"},
-  {m:"ouro",n:"Pré-JEMG SH",a:2025,c:["Masculino · Módulo I","Feminino · Módulos I e II"]},
+  {m:"ouro",n:"Pré-JEMG SH",a:2025,c:["Masculino · Módulo II","Feminino · Módulos I e II"]},
+  {m:"ouro",n:"Torneio Relâmpago de Futsal (Crisólita/MG)",a:2025,c:"Masculino · Adulto"},
   {m:"ouro",n:"Torneio dos Amigos Umburatiba",a:2024,c:"Masculino · Adulto"},
   {m:"ouro",n:"Copa NUCA",a:2024,c:"Feminino · Módulo II"},
   {m:"prata",n:"JEMG",a:2026,c:"Masculino · Módulo II"},
   {m:"prata",n:"JEMG",a:2024,c:"Feminino · Módulo II"},
+  {m:"prata",n:"2º Torneio de Futsal Feminino (Crisólita/MG)",a:2024,c:"Feminino · Sub-17"},
   {m:"prata",n:"JEMG",a:2022,c:"Masculino · Módulo I"},
   {m:"prata",n:"Liga dos Campeões",a:2022,c:["Masculino · Sub-12","Masculino · Sub-16"]},
   {m:"bronze",n:"JEMG",a:2025,c:"Feminino · Módulo I"},
@@ -524,8 +552,8 @@ var CFG={
  trajetoria:[
   ["2021","Nasce o FutsalFDV","Começa a trajetória que daria origem ao Futsal Social."],
   ["2022","Dupla prata","Vice-campeões no JEMG (Módulo I) e na Liga dos Campeões (Sub-12 e Sub-16), no masculino."],
-  ["2024","Temporada de títulos","Ouro na Copa NUCA e no Torneio dos Amigos Umburatiba. Prata no JEMG e bronze na Copa Integração."],
-  ["2025","Ouro e bronze","Ouro na Liga dos Campeões (Sub-16) e no Pré-JEMG SH. Bronze no JEMG feminino."],
+  ["2024","Temporada de títulos","Ouro na Copa NUCA e no Torneio dos Amigos Umburatiba. Prata no JEMG e no 2º Torneio Feminino Sub-17 de Crisólita. Bronze na Copa Integração."],
+  ["2025","Ouro e bronze","Ouro na Liga dos Campeões (Sub-16), no Pré-JEMG SH e no Torneio Relâmpago de Crisólita. Bronze no JEMG feminino."],
   ["2026","Ano de ouro","Ouro no JEMG feminino (Módulo I) e no Torneio de Verão Machacalis. Prata no JEMG masculino (Módulo II)."]
  ],
 
@@ -546,25 +574,15 @@ var CFG={
  /* {cat:"Competições",titulo:"",data:"2026-05-10",texto:"",img:"noticia-01.jpg",link:"https://..."} */
  noticias:[],
 
- /* GALERIA: até 12 fotos. o = "h" (horizontal 3:2, 1600x1067) ou "v" (vertical 2:3, 1067x1600).
-    Só aparecem as que existirem na pasta (aceita .jpg, .jpeg, .png, .webp, .JPG). Sem nenhuma foto, a seção some sozinha. */
- galeria:[
-  {f:"galeria-01.jpg",o:"h",d:"horizontal: equipe campeã comemorando o ouro no JEMG 2026"},
-  {f:"galeria-02.jpg",o:"v",d:"vertical: atleta do feminino em ação"},
-  {f:"galeria-03.jpg",o:"h",d:"horizontal: treino da equipe masculina"},
-  {f:"galeria-04.jpg",o:"h",d:"horizontal: lance de jogo em quadra"},
-  {f:"galeria-05.jpg",o:"v",d:"vertical: entrega de medalhas / premiação"},
-  {f:"galeria-06.jpg",o:"h",d:"horizontal: equipe e comissão técnica juntos"},
-  {f:"galeria-07.jpg",o:"v",d:"vertical: comemoração de gol"},
-  {f:"galeria-08.jpg",o:"h",d:"horizontal: equipe masculina posando"},
-  {f:"galeria-09.jpg",o:"h",d:"horizontal: bastidores / aquecimento"},
-  {f:"galeria-10.jpg",o:"v",d:"vertical: torcida e familiares"},
-  {f:"galeria-11.jpg",o:"h",d:"horizontal: categoria de base em treino"},
-  {f:"galeria-12.jpg",o:"v",d:"vertical: taça ou medalhas"}
- ],
+ /* GALERIA (funciona com 80 fotos ou mais). Coloque as fotos na pasta "fotos" do repositório, com nome
+    categoria-NN.jpg, numeradas em sequência a partir de 01 e sem pular número. Ex.: fotos/treino-01.jpg, fotos/treino-02.jpg...
+    Horizontal ou vertical: o site detecta sozinho. Aceita .jpg, .jpeg, .png, .webp e .JPG.
+    cats = [prefixo do arquivo, nome do filtro]. max = limite de fotos por categoria. inicial = quantas aparecem antes do "Ver mais". */
+ galeria:{pasta:"fotos/",max:40,inicial:16,cats:[["treino","Treinos"],["jogo","Jogos"],["competicao","Competições"],["equipe","Equipes"],["bastidores","Bastidores"]]},
 
- /* {nome:"Marca",logo:"parceiro-marca.png",link:"https://instagram.com/...",tipo:"patrocinador|parceiro|apoio"} */
+ /* {nome:"Marca",logo:"parceiro-marca.png",link:"https://instagram.com/...",tipo:"patrocinador|parceiro|apoio",texto:"..."} */
  parceiros:[
+  {nome:"Instituto Cruz Azul",logo:"instituto-cruz-azul.png",link:"https://www.instagram.com/instituto_cruz_azul",tipo:"apoio",texto:"Instituto que apoia os treinos do Futsal Social com materiais: coletes, mochilas e camisetas."},
   {nome:"Pé de Anjo",logo:"pe-de-anjo.png",link:"https://www.instagram.com/bbotelho12/",tipo:"parceiro",texto:"Projeto que arrecada fundos e tênis de futsal usados para doar a quem não tem condições. Já ajudou mais de 15 crianças e adolescentes, com tênis usados e novos."}
  ]
 };
@@ -572,7 +590,7 @@ var CFG={
 
 var $=function(i){return document.getElementById(i)};
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-function safe(u){return /^(https?:\/\/|#|[\w.-]+\.(png|jpe?g|webp|gif)$)/i.test(u)?u:"#"}
+function safe(u){return /^(https?:\/\/|mailto:|#|[\w\/.-]+\.(png|jpe?g|webp|gif)$)/i.test(u)?u:"#"}
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h)e.innerHTML=h;return e}
 /* espaço de imagem ausente: limpo em produção, com dica no modo de edição */
 function ph(src,alt,hint){var d=el("div","ph");d.setAttribute("role","img");d.setAttribute("aria-label",alt||"");
@@ -587,11 +605,11 @@ function pic(src,alt,o){o=o||{};var d=el("div","pic"),i=new Image();i.alt=alt||"
  i.onload=function(){if(o.auto&&i.naturalWidth){var r=i.naturalWidth/i.naturalHeight;if(Math.abs(r-o.auto)>.12){d.classList.add("fit");d.style.setProperty("--bg","url(\""+encodeURI(src)+"\")")}}};
  i.onerror=function(){var p=ph(src,alt,o.hint);p.className+=" fill";d.innerHTML="";d.appendChild(p)};
  i.src=src;d.appendChild(i);return d}
-/* descobre qual extensão existe (.jpg, .jpeg, .png, .webp, .JPG) com requisições leves (HEAD); em file:// assume o nome original */
+/* descobre qual extensão existe (.jpg, .jpeg, .png, .webp, .JPG): requisições leves (HEAD) na internet; localmente testa carregando a imagem */
 function probe(f,cb){var m=f.match(/^(.*)\.(\w+)$/),c=[f];if(m)["jpg","jpeg","png","webp","JPG"].forEach(function(e){var u=m[1]+"."+e;if(c.indexOf(u)<0)c.push(u)});
  (function nx(k){if(k>=c.length)return cb(null);
-  if(!window.fetch||location.protocol==="file:")return cb(f);
-  fetch(c[k],{method:"HEAD"}).then(function(r){var t=r.headers.get("content-type")||"";if(r.ok&&/^image\//i.test(t))cb(c[k]);else nx(k+1)}).catch(function(){nx(k+1)})})(0)}
+  if(!window.fetch||location.protocol==="file:"){var t=new Image();t.onload=function(){cb(c[k])};t.onerror=function(){nx(k+1)};t.src=c[k];return}
+  fetch(c[k],{method:"HEAD"}).then(function(r){var ty=r.headers.get("content-type")||"";if(r.ok&&/^image\//i.test(ty))cb(c[k]);else nx(k+1)}).catch(function(){nx(k+1)})})(0)}
 var REDUCE=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
 
 /* hero: foto + vídeo opcional (não carrega em economia de dados nem com movimento reduzido) */
@@ -658,19 +676,31 @@ CFG.conquistas.forEach(function(c,i){var cl=String(c.m).toLowerCase(),d=el("arti
  a.appendChild(img(n.img,n.titulo));var d=el("div","t");var dt=n.data?new Date(n.data+"T12:00:00").toLocaleDateString("pt-BR"):"";
  d.innerHTML="<em>"+esc(n.cat||"")+(dt?" · "+dt:"")+"</em><h3>"+esc(n.titulo)+"</h3><p>"+esc(n.texto||"")+"</p>";a.appendChild(d);w.appendChild(a)})})();
 
-/* galeria: mosaico. Só mostra fotos existentes; sem nenhuma, a seção some. Lightbox com setas, teclado e deslizar */
+/* galeria: descobre as fotos da pasta por numeração, filtros, "ver mais" e lightbox com setas/teclado/deslizar */
 var LB=[],LBI=0;
 function lbShow(i){LBI=(i+LB.length)%LB.length;$("lbi").src=LB[LBI].src;$("lbi").alt=LB[LBI].alt;$("lbc").textContent=(LBI+1)+" / "+LB.length;
  var m=LB.length<2;$("lbp").hidden=m;$("lbn").hidden=m}
-(function(){var g=CFG.galeria,box=$("gal"),res=[],n=g.length;
- function build(){var c=0;
-  g.forEach(function(x,i){var src=res[i];if(!src&&!CFG.modoEdicao)return;c++;var k=c,b=el("button",x.o==="v"?"v":"h");b.type="button";b.setAttribute("aria-label","Ampliar foto "+k);
-   var alt=x.alt||"Galeria do Futsal Social, foto "+k;
-   if(src){var im=img(src,alt);im.onerror=function(){b.remove()};b.appendChild(im);var idx=LB.length;LB.push({src:src,alt:alt});b.onclick=function(){lbShow(idx);$("lb").showModal()}}
-   else b.appendChild(ph(x.f,alt,x.d));
-   box.appendChild(b)});
-  if(!c){$("galeria").hidden=true;document.querySelectorAll('a[href="#galeria"]').forEach(function(a){(a.closest("li")||a).hidden=true});$("apoiar").classList.add("alt")}}
- g.forEach(function(x,i){probe(x.f,function(f){res[i]=f;if(!--n)build()})})})();
+(function(){var G=CFG.galeria,box=$("gal"),tabs=$("gtabs"),more=$("gmore"),mb=$("gmorebtn"),found={},pend=G.cats.length,state={cat:"",shown:G.inicial};
+ function hideAll(){$("galeria").hidden=true;document.querySelectorAll('a[href="#galeria"]').forEach(function(a){(a.closest("li")||a).hidden=true})}
+ function render(){var list=[];
+  if(state.cat)list=(found[state.cat]||[]).slice();
+  else{var mx=0;G.cats.forEach(function(c){mx=Math.max(mx,(found[c[0]]||[]).length)});for(var k=0;k<mx;k++)G.cats.forEach(function(c){var f=found[c[0]]||[];if(f[k])list.push(f[k])})}
+  box.innerHTML="";LB=[];
+  list.forEach(function(it,i){LB.push({src:it.src,alt:it.alt});if(i>=state.shown)return;
+   var b=el("button");b.type="button";b.setAttribute("aria-label","Ampliar foto "+(i+1));var im=img(it.src,it.alt);
+   im.onload=function(){if(im.naturalWidth)b.style.aspectRatio=im.naturalWidth+"/"+im.naturalHeight};
+   b.appendChild(im);b.onclick=function(){lbShow(i);$("lb").showModal()};box.appendChild(b)});
+  var left=list.length-state.shown;more.hidden=left<=0;if(left>0)mb.textContent="Ver mais fotos ("+left+")"}
+ mb.onclick=function(){state.shown+=G.inicial;render()};
+ function done(){var tot=0,cats=[];G.cats.forEach(function(c){var n=(found[c[0]]||[]).length;tot+=n;if(n)cats.push(c)});
+  if(!tot){hideAll();$("apoiar").classList.add("alt");return}
+  if(cats.length>1){[["","Todas"]].concat(cats).forEach(function(c,k){var b=el("button","tab");b.type="button";b.textContent=c[1];b.setAttribute("aria-pressed",k===0?"true":"false");
+   b.onclick=function(){tabs.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");state.cat=c[0];state.shown=G.inicial;render()};tabs.appendChild(b)})}
+  render()}
+ G.cats.forEach(function(c){found[c[0]]=[];var n=1;
+  (function nx(){if(n>G.max){if(!--pend)done();return}
+   var f=G.pasta+c[0]+"-"+(n<10?"0":"")+n+".jpg";
+   probe(f,function(r){if(!r){if(!--pend)done();return}found[c[0]].push({src:r,alt:c[1].replace(/s$/,"")+" do Futsal Social, foto "+n});n++;nx()})})()})})();
 $("lbx").onclick=function(){$("lb").close()};
 $("lbp").onclick=function(){lbShow(LBI-1)};$("lbn").onclick=function(){lbShow(LBI+1)};
 $("lb").addEventListener("click",function(e){if(e.target===this)this.close()});
@@ -682,9 +712,11 @@ document.addEventListener("keydown",function(e){if(!$("lb").open)return;if(e.key
 (function(){var w=$("plist"),T=[["patrocinador","Patrocinadores"],["parceiro","Parceiros"],["apoio","Apoio"]],temPat=false;
  T.forEach(function(t){var l=CFG.parceiros.filter(function(p){return p.tipo===t[0]});if(!l.length)return;if(t[0]==="patrocinador")temPat=true;
   w.appendChild(el("h3","pt",t[1]));var r=el("div","logos");
-  l.forEach(function(p){var a=el("a",p.texto?"pcard":"");a.href=safe(p.link);a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label",p.nome);a.appendChild(img(p.logo,p.nome));if(p.texto)a.appendChild(el("p","","<b>"+esc(p.nome)+"</b><br>"+esc(p.texto)));r.appendChild(a)});w.appendChild(r)});
+  l.forEach(function(p){var a=el("a",p.texto?"pcard":"");a.href=safe(p.link);a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label",p.nome);
+   var im=img(p.logo,p.nome);im.onerror=function(){var s=el("span","lg",esc(p.nome));if(im.parentNode)im.parentNode.replaceChild(s,im)};a.appendChild(im);
+   if(p.texto)a.appendChild(el("p","","<b>"+esc(p.nome)+"</b><br>"+esc(p.texto)));r.appendChild(a)});w.appendChild(r)});
  if(!temPat){w.appendChild(el("h3","pt","Patrocinadores"));var sl=el("div","logos"),sa=el("a","slot","<b>Sua marca aqui</b><span>Torne-se patrocinador</span>");sa.href="#seja-parceiro";sl.appendChild(sa);w.appendChild(sl)}})();
-$("ptn").href=safe(CFG.contatoParceria);
+(function(){var p=$("ptn");p.href=safe(CFG.contatoParceria);if(/^mailto:/.test(p.href)){p.removeAttribute("target");p.removeAttribute("rel")}else{p.target="_blank";p.rel="noopener noreferrer"}})();
 $("yr").textContent=new Date().getFullYear();
 
 /* menu mobile (tela cheia, com trava de rolagem) */
@@ -700,8 +732,8 @@ addEventListener("resize",function(){if(innerWidth>=1240)menu(false)});
  function up(){tk=false;var h=document.documentElement,mx=h.scrollHeight-innerHeight,y=scrollY||h.scrollTop;pr.style.width=(mx>0?Math.min(100,y/mx*100):0)+"%";hd.classList.toggle("sc",y>20);
   fab.classList.toggle("on",y>innerHeight*.8&&!hide&&!mn.classList.contains("open"))}
  addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(up)}},{passive:true});addEventListener("resize",up);up();
- if("IntersectionObserver"in window){var fo=new IntersectionObserver(function(es){es.forEach(function(e){e.target._v=e.isIntersecting});hide=["seja-parceiro","apoiar"].some(function(i){return $(i)._v});up()},{threshold:.15});
-  ["seja-parceiro","apoiar"].forEach(function(i){fo.observe($(i))})}})();
+ if("IntersectionObserver"in window){var fo=new IntersectionObserver(function(es){es.forEach(function(e){e.target._v=e.isIntersecting});hide=["seja-parceiro","apoiar","contato"].some(function(i){return $(i)._v});up()},{threshold:.15});
+  ["seja-parceiro","apoiar","contato"].forEach(function(i){fo.observe($(i))})}})();
 
 /* reveal + contagem */
 var rv=document.querySelectorAll(".rv");
