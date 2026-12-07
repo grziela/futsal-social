@@ -609,7 +609,70 @@ var CFG={
     Dentro de cada pasta, as fotos se chamam categoria-NN.ext numeradas em sequência: treino/treino-01.jpg, treino/treino-02.jpeg...
     Qualquer formato (.jpg, .jpeg, .png, .webp, .JPG...) e horizontal ou vertical: o site detecta sozinho.
     cats = [prefixo do arquivo, nome do filtro, pasta]. max = limite por categoria. inicial = quantas aparecem antes do "Ver mais". */
- galeria:{max:40,inicial:16,cats:[["treino","Treinos","treino"],["jogo","Jogos","jogo"],["competicao","Competições","competicao"],["equipe","Equipes","equipe"],["bastidores","Bastidores","bastidores"]]},
+ galeria:{max:40,inicial:16,cats:[["treino","Treinos","treino"],["jogo","Jogos","jogo"],["competicao","Competições","competicao"],["equipe","Equipes","equipe"],["bastidores","Bastidores","bastidores"]],
+  fotos:{
+   bastidores:["https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612399/bastidores-01.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612399/bastidores-02.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612399/bastidores-03.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612401/bastidores-04.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612398/bastidores-05.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612399/bastidores-06.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612760/bastidores-07.jpg"],
+   competicao:["https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612474/competicao-01.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612474/competicao-02.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612474/competicao-03.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612475/competicao-04.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612475/competicao-05.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612481/competicao-06.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612664/competicao-07.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612478/competicao-08.jpg"],
+   equipe:["https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612483/equipe-01.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612482/equipe-02.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612482/equipe-03.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612487/equipe-04.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612482/equipe-05.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612489/equipe-06.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612490/equipe-07.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612486/equipe-08.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612491/equipe-09.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612483/equipe-10.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612664/equipe-11.jpg"],
+   jogo:["https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612387/jogo-01.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612385/jogo-02.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612386/jogo-03.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612388/jogo-04.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612387/jogo-05.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612388/jogo-06.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612388/jogo-07.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612388/jogo-08.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612390/jogo-09.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612389/jogo-10.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612389/jogo-11.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612390/jogo-12.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612393/jogo-13.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612389/jogo-14.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612395/jogo-15.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612395/jogo-16.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612397/jogo-17.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612391/jogo-18.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612385/jogo-19.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612386/jogo-20.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612386/jogo-21.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612386/jogo-22.jpg"],
+   treino:["https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612371/treino-01.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612381/treino-02.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612368/treino-03.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612369/treino-04.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612378/treino-05.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612383/treino-06.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612613/treino-07.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612372/treino-08.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612382/treino-09.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612332/treino-10.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612381/treino-11.jpg",
+    "https://res.cloudinary.com/q6ja5dbu/image/upload/v1796612382/treino-12.jpg"]
+  }
+ },
 
  /* {nome:"Marca",logo:"parceiro-marca.png",link:"https://instagram.com/...",tipo:"patrocinador|parceiro|apoio",texto:"..."} */
  parceiros:[
@@ -730,10 +793,16 @@ function lbShow(i){LBI=(i+LB.length)%LB.length;$("lbi").src=LB[LBI].src;$("lbi")
   if(cats.length>1){[["","Todas"]].concat(cats).forEach(function(c,k){var b=el("button","tab");b.type="button";b.textContent=c[1];b.setAttribute("aria-pressed",k===0?"true":"false");
    b.onclick=function(){tabs.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");state.cat=c[0];state.shown=G.inicial;render()};tabs.appendChild(b)})}
   render()}
- G.cats.forEach(function(c){found[c[0]]=[];var n=1,miss=0;
-  (function nx(){if(n>G.max||miss>=2){if(!--pend)done();return}
-   var f=c[2]+"/"+c[0]+"-"+(n<10?"0":"")+n+".jpg",num=n;
-   probe(f,function(r){n++;if(!r){miss++;nx();return}miss=0;found[c[0]].push({src:r,alt:c[1].replace(/s$/,"")+" do Futsal Social, foto "+num});nx()})})()})})();
+ if(G.fotos){
+  G.cats.forEach(function(c){found[c[0]]=(G.fotos[c[0]]||[]).map(function(url,i){return{src:url,alt:c[1].replace(/s$/,"")+" do Futsal Social, foto "+(i+1)}})});
+  done();
+ }else{
+  G.cats.forEach(function(c){found[c[0]]=[];var n=1,miss=0;
+   (function nx(){if(n>G.max||miss>=2){if(!--pend)done();return}
+    var f=c[2]+"/"+c[0]+"-"+(n<10?"0":"")+n+".jpg",num=n;
+    probe(f,function(r){n++;if(!r){miss++;nx();return}miss=0;found[c[0]].push({src:r,alt:c[1].replace(/s$/,"")+" do Futsal Social, foto "+num});nx()})})()})()
+ }
+})();
 $("lbx").onclick=function(){$("lb").close()};
 $("lbp").onclick=function(){lbShow(LBI-1)};$("lbn").onclick=function(){lbShow(LBI+1)};
 $("lb").addEventListener("click",function(e){if(e.target===this)this.close()});
